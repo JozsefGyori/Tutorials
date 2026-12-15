@@ -1,0 +1,2 @@
+@supports(view-transition-name:none){@media(prefers-reduced-motion:no-preference){@view-transition{navigation: auto;
+    }.tutorial-hero-title,.mission-hero-title{view-transition-name:hero-title}}}
